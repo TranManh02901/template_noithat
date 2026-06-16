@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tin tức</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- <link rel="stylesheet" href="./css/fancybox.css"> -->
+    <link rel="stylesheet" href="./css/owl.carousel.min.css">
+    <link rel="stylesheet" href="./css/sweetalert2.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="body-over">
+        <!-- header  -->
+        <div class="header header_menu">
+            <div class="row">
+                <div class="col-sm-2 col-xs-6">
+                    <div class="h-logo">
+                        <a href="#">
+                            <img class="logo-in" src="./img/logo/logo.png" alt="logo">
+                            <img class="logo-out" src="./img/logo/logo--in.png" alt="logo">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-sm-10 col-xs-6">
+                    <div class="h-menu mb-off9">
+                        <ul class="lv1">
+                            <li><a class="link" href="#">Trang chủ</a></li>
+                            <li><a class="link" href="#">Giới thiệu</a></li>
+                            <li><a class="link" href="#">Dự án</a>
+                                <ul class="lv2">
+                                    <li><a class="link" href="#">Căn hộ</a></li>
+                                    <li><a class="link" href="#">Nhà phố</a></li>
+                                    <li><a class="link" href="#">Biệt thự - villa</a></li>
+                                    <li><a class="link" href="#">Văn phòng</a></li>
+                                    <li><a class="link" href="#">Công trình thực tế</a></li>
+                                    <li><a class="link" href="#">Hồ sơ chi tiết dự án tham khảo</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="link" href="#">Nội thất</a></li>
+                            <li><a class="link" href="#">Kiến trúc</a></li>
+                            <li><a class="link" href="#">Quy trình làm việc</a></li>
+                            <li><a class="link" href="#">Blog</a></li>
+                            <li><a class="link" href="#">liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="menu-mb-btn mb_menu mb-on9">
+                        <a href="javscript:;">
+                            <svg width='24' height='24'>
+                                <use href='#menu-mb'></use>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- header end -->
+
+        <div class="menu-mb-box menu_mb_box">
+            <div class="menu_mb_close">
+                <svg width="18" height="18">
+                    <use href='#close-menu'></use>
+                </svg>
+            </div>
+            <div class="mmbox-head">
+                <h2>Menu</h2>
+            </div>
+            <div class="mmbox-body">
+                <ul class="menumb-lv1-box">
+                    <li><a class="link" href="https://wbhoa.webpx.com.vn/">Trang chủ</a></li>
+                    <li class="open_lv2_1">
+                        <a class="link" href="https://wbhoa.webpx.com.vn/gioi-thieu.html">
+                            Giới thiệu </a>
+                    </li>
+                    <li class="open_lv2_1">
+                        <a class="link" href="https://wbhoa.webpx.com.vn/san-pham.html">
+                            Sản phẩm </a>
+                        <button>
+                            <svg width="20" height="20">
+                                <use href="#nav"></use>
+                            </svg>
+                        </button>
+                        <div class="menumb-lv2-box menumb_lv2_1">
+                            <p class="arrow-back arrow_back">
+                                <svg width="20" height="20">
+                                    <use href="#nav"></use>
+                                </svg>
+                                Sản phẩm
+                            </p>
+                            <ul class="menumb-lv2 lv2_stt1">
+                                <li><a class="link" href="https://wbhoa.webpx.com.vn/hoa-xuan.html">Hoa Xuân</a></li>
+                                <li><a class="link" href="https://wbhoa.webpx.com.vn/hoa-ha.html">Hoa Hạ</a></li>
+                                <li><a class="link" href="https://wbhoa.webpx.com.vn/hoa-thu.html">Hoa Thu</a></li>
+                                <li><a class="link" href="https://wbhoa.webpx.com.vn/hoa-dong.html">Hoa Đông</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="open_lv2_1">
+                        <a class="link" href="https://wbhoa.webpx.com.vn/tin-tuc.html">
+                            Tin tức </a>
+                        <button>
+                            <svg width="20" height="20">
+                                <use href="#nav"></use>
+                            </svg>
+                        </button>
+                        <div class="menumb-lv2-box menumb_lv2_1">
+                            <p class="arrow-back arrow_back">
+                                <svg width="20" height="20">
+                                    <use href="#nav"></use>
+                                </svg>
+                                Tin tức
+                            </p>
+                            <ul class="menumb-lv2 lv2_stt1">
+                                <li><a class="link" href="https://wbhoa.webpx.com.vn/thi-truong-hoa.html">Thị Trường
+                                        Hoa</a></li>
+                                <li><a class="link" href="https://wbhoa.webpx.com.vn/cham-soc-hoa.html">Chăm sóc hoa</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="open_lv2_1">
+                        <a class="link" href="https://wbhoa.webpx.com.vn/lien-he">
+                            Liên hệ </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- side banner -->
+        <div class="side-banner">
+            <img src="./img/banner/banner1.jpg" alt="banner">
+            <div class="side-banner-text">
+                <h1 class="title">Han Jardin Project</h1>
+                <h2 class="des">By BAZZO Studio</h2>
+            </div>
+        </div>
+        <!-- side banner end -->
+
+        <div class="blog-list1">
+            <div class="wrap">
+                <div class="container-fluid">
+                    <div class="btn-link">Bài viết mới</div>
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="news-item">
+                                <div class="news-img">
+                                    <div class="wrap-img img-100">
+                                        <img src="./img/product/in/1.1.png" alt="news">
+                                    </div>
+                                </div>
+                                <div class="news-text">
+                                    <a class="news-title" href="#">Ngắm Sao Trong Căn Hộ “ĐỘC BẢN” Tại Dự Án Han Jardin
+                                        Có Gì Đặc Biệt</a>
+                                    <div class="news-date">12/07/2024</div>
+                                    <div class="news-des">
+                                        <p>Nền tảng thẩm mỹ trong thiết kế nội thất luôn vận động theo dòng chảy thời
+                                            gian, nhưng những giá trị</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="row bl1-cus-row">
+                                <div class="col-sm-6 col-xs-6 bl1-cus-col">
+                                    <div class="news-item2">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.2.png" alt="news">
+                                            </div>
+                                        </a>
+                                        <a href="#" class="news-title">Hiện Thực Hóa "CĂN HỘ THƯ GIÃN" Nhưng Vẫn Tối
+                                            Giản Và Sang Trọng Tại The Legend Nguyễn Tuân.</a>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 col-xs-6 bl1-cus-col">
+                                    <div class="news-item2">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.2.png" alt="news">
+                                            </div>
+                                        </a>
+                                        <a href="#" class="news-title">Hiện Thực Hóa "CĂN HỘ THƯ GIÃN" Nhưng Vẫn Tối
+                                            Giản Và Sang Trọng Tại The Legend Nguyễn Tuân.</a>
+                                    </div>
+                                </div>
+                                <div class="clearfix"></div>
+                                <div class="col-sm-6 col-xs-6 bl1-cus-col">
+                                    <div class="news-item2">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.2.png" alt="news">
+                                            </div>
+                                        </a>
+                                        <a href="#" class="news-title">Hiện Thực Hóa "CĂN HỘ THƯ GIÃN" Nhưng Vẫn Tối
+                                            Giản Và Sang Trọng Tại The Legend Nguyễn Tuân.</a>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 col-xs-6 bl1-cus-col">
+                                    <div class="news-item2">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.2.png" alt="news">
+                                            </div>
+                                        </a>
+                                        <a href="#" class="news-title">Hiện Thực Hóa "CĂN HỘ THƯ GIÃN" Nhưng Vẫn Tối
+                                            Giản Và Sang Trọng Tại The Legend Nguyễn Tuân.</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gach-chan"></div>
+                    <div class="row">
+                        <div class="col-sm-8">
+                            <div class="blog-list-in">
+                                <div class="news-item3">
+                                    <div class="news-item3-img">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.3.png" alt="blog">
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="news-item3-text">
+                                        <a class="n3-title" href="#">Tạo Dựng Không Gian Sống Bền Vững Cùng Gam Màu
+                                            Trung Tính và Đề Cao Công Năng</a>
+                                        <div class="n3-date">12/07/2024</div>
+                                        <div class="n3-des">
+                                            <p>Nền tảng thẩm mỹ trong thiết kế nội thất luôn vận động theo dòng chảy
+                                                thời gian, nhưng những giá trị</p>
+                                        </div>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                                <div class="news-item3">
+                                    <div class="news-item3-img">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.3.png" alt="blog">
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="news-item3-text">
+                                        <a class="n3-title" href="#">Tạo Dựng Không Gian Sống Bền Vững Cùng Gam Màu
+                                            Trung Tính và Đề Cao Công Năng</a>
+                                        <div class="n3-date">12/07/2024</div>
+                                        <div class="n3-des">
+                                            <p>Nền tảng thẩm mỹ trong thiết kế nội thất luôn vận động theo dòng chảy
+                                                thời gian, nhưng những giá trị</p>
+                                        </div>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                                <div class="news-item3">
+                                    <div class="news-item3-img">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.3.png" alt="blog">
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="news-item3-text">
+                                        <a class="n3-title" href="#">Tạo Dựng Không Gian Sống Bền Vững Cùng Gam Màu
+                                            Trung Tính và Đề Cao Công Năng</a>
+                                        <div class="n3-date">12/07/2024</div>
+                                        <div class="n3-des">
+                                            <p>Nền tảng thẩm mỹ trong thiết kế nội thất luôn vận động theo dòng chảy
+                                                thời gian, nhưng những giá trị</p>
+                                        </div>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                                <div class="news-item3">
+                                    <div class="news-item3-img">
+                                        <a href="#">
+                                            <div class="wrap-img img-100">
+                                                <img src="./img/product/in/1.3.png" alt="blog">
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="news-item3-text">
+                                        <a class="n3-title" href="#">Tạo Dựng Không Gian Sống Bền Vững Cùng Gam Màu
+                                            Trung Tính và Đề Cao Công Năng</a>
+                                        <div class="n3-date">12/07/2024</div>
+                                        <div class="n3-des">
+                                            <p>Nền tảng thẩm mỹ trong thiết kế nội thất luôn vận động theo dòng chảy
+                                                thời gian, nhưng những giá trị</p>
+                                        </div>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+
+                                <div class="pagination-box">
+                                    <div class="current"><a>1</a></div>
+                                    <div><a href="#">2</a></div>
+                                    <div><a href="#">3</a></div>
+                                    <div><a href="#">4</a></div>
+                                    <div><a href="#" rel="last">&gt;</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="blog-side">
+                                <div class="blog-list-side">
+                                    <div class="blog-side-head">
+                                        Bài viết gần đây
+                                    </div>
+                                    <div class="blog-side-body">
+                                        <div class="news-item4">
+                                            <div class="n4-img">
+                                                <div class="wrap-img img-100">
+                                                    <img src="./img/product/in/1.7.png" alt="blog">
+                                                </div>
+                                            </div>
+                                            <div class="n4-text">
+                                                <a href="#" class="n4-title">Ngắm Sao Trong Căn Hộ “ĐỘC BẢN” Tại Dự Án
+                                                    Han
+                                                    Jardin Có Gì Đặc Biệt </a>
+                                                <div class="n4-date">26/12/2024</div>
+                                            </div>
+                                            <div class="clearfix"></div>
+                                        </div>
+                                        <div class="news-item4">
+                                            <div class="n4-img">
+                                                <div class="wrap-img img-100">
+                                                    <img src="./img/product/in/1.7.png" alt="blog">
+                                                </div>
+                                            </div>
+                                            <div class="n4-text">
+                                                <a href="#" class="n4-title">Ngắm Sao Trong Căn Hộ “ĐỘC BẢN” Tại Dự Án
+                                                    Han
+                                                    Jardin Có Gì Đặc Biệt </a>
+                                                <div class="n4-date">26/12/2024</div>
+                                            </div>
+                                            <div class="clearfix"></div>
+                                        </div>
+                                        <div class="news-item4">
+                                            <div class="n4-img">
+                                                <div class="wrap-img img-100">
+                                                    <img src="./img/product/in/1.7.png" alt="blog">
+                                                </div>
+                                            </div>
+                                            <div class="n4-text">
+                                                <a href="#" class="n4-title">Ngắm Sao Trong Căn Hộ “ĐỘC BẢN” Tại Dự Án
+                                                    Han
+                                                    Jardin Có Gì Đặc Biệt </a>
+                                                <div class="n4-date">26/12/2024</div>
+                                            </div>
+                                            <div class="clearfix"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer" style="background-image: url(./img/banner/footer-banner.png);">
+            <div class="wrap">
+                <div class="container-fluid">
+                    <div class="col-sm-3">
+                        <div class="footer-item">
+                            <div class="flogo">
+                                <img src="./img/logo/footer-logo.png" alt="footer logo">
+                            </div>
+                            <p class="fdes">BAZZO Việt Nam - chúng tôi không chỉ tạo nên những ngôi nhà, mà còn góp
+                                phần
+                                tạo ra những
+                                nơi yêu
+                                thương, nơi mà mỗi gia đình đều tìm thấy niềm vui và ấm áp.</p>
+                            <ul class="fsocial">
+                                <li><a class="link link-fb" href="#">
+                                        <svg width='15' height='15'>
+                                            <use href='#fb'></use>
+                                        </svg>
+                                    </a></li>
+                                <li><a class="link link-tt" href="#">
+                                        <svg width='15' height='15'>
+                                            <use href='#tt'></use>
+                                        </svg>
+                                    </a></li>
+                                <li><a class="link link-yt" href="#">
+                                        <svg width='15' height='15'>
+                                            <use href='#yt'></use>
+                                        </svg>
+                                    </a></li>
+                                <li><a class="link link-in" href="#">
+                                        <svg width='15' height='15'>
+                                            <use href='#in'></use>
+                                        </svg>
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="footer-item">
+                            <h2 class="ftitle">THÔNG TIN LIÊN HỆ</h2>
+                            <ul class="finfo">
+                                <li><a class="link" href="#">
+                                        <svg width='16' height='16'>
+                                            <use href='#map'></use>
+                                        </svg>
+                                        A05 L12 An Vượng Villa, KĐT Dương Nội, Hà Đông, Hà Nội.
+                                    </a></li>
+                                <li><a class="link" href="#">
+                                        <svg width='16' height='16'>
+                                            <use href='#mail'></use>
+                                        </svg>
+                                        Email: Bazzovietnam@gmail.com
+                                    </a></li>
+                                <li><a class="link" href="#">
+                                        <svg width='16' height='16'>
+                                            <use href='#phone'></use>
+                                        </svg>
+                                        Số điện thoại: 0939 922 388
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-3 visible-xs">
+                        <div class="footer-item">
+                            <h2 class="ftitle">BAZZO STUDIO MAP</h2>
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14901.675978263893!2d105.81728845!3d20.97583515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab8a80027357%3A0x8442a34816a9aad!2zMzcgTmcuIDI3IMSQLiDEkOG6oWkgQ-G7kyBWaeG7h3QsIEPhuqd1IEThu4FuLCBIYWkgQsOgIFRyxrBuZywgSMOgIE7hu5lpIDEwMDAwMCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1754639799594!5m2!1svi!2s"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="footer-item">
+                            <h2 class="ftitle">TÌM CHÚNG TÔI TRÊN</h2>
+                            <img src="/img/banner/footer-fb.png" alt="tam thoi">
+                        </div>
+                    </div>
+                    <div class="col-sm-3 hidden-xs">
+                        <div class="footer-item">
+                            <h2 class="ftitle">BAZZO STUDIO MAP</h2>
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14901.675978263893!2d105.81728845!3d20.97583515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab8a80027357%3A0x8442a34816a9aad!2zMzcgTmcuIDI3IMSQLiDEkOG6oWkgQ-G7kyBWaeG7h3QsIEPhuqd1IEThu4FuLCBIYWkgQsOgIFRyxrBuZywgSMOgIE7hu5lpIDEwMDAwMCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1754639799594!5m2!1svi!2s"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="box-bottom">
+            <a class="to-top to_top hover-inout" href="javascript:;">To top</a>
+            <p class="copyright">© 2023 Bazzovietnam.com</p>
+        </div>
+
+        <div class="social-fix">
+            <ul>
+                <li><a class="link" href="#">
+                        <svg width="44" height="44">
+                            <use href='#fix-phone'></use>
+                        </svg>
+                    </a></li>
+                <li><a class="link" href="#">
+                        <svg width="44" height="44">
+                            <use href='#fix-mess'></use>
+                        </svg>
+                    </a></li>
+                <li><a class="link" href="#">
+                        <svg width="44" height="44">
+                            <use href='#fix-zalo'></use>
+                        </svg>
+                    </a></li>
+            </ul>
+        </div>
+
+        <div class="totop-mb to_top_mb">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M19.8002 13.7073L10.4607 4.36844C10.3273 4.23486 10.1738 4.16797 10.0001 4.16797C9.82645 4.16797 9.67266 4.23486 9.53915 4.36844L0.200471 13.7073C0.0666833 13.841 0 13.9946 0 14.1683C0 14.3419 0.0668939 14.4957 0.200471 14.6292L1.20226 15.6309C1.33584 15.7645 1.48956 15.8312 1.66322 15.8312C1.83688 15.8312 1.9906 15.7645 2.12418 15.6309L10.0001 7.75511L17.8763 15.6314C18.0098 15.765 18.1636 15.8313 18.337 15.8313C18.5109 15.8313 18.6647 15.7645 18.7982 15.6314L19.8001 14.6292C19.9336 14.4957 19.9999 14.3419 19.9999 14.1684C20 13.9946 19.9337 13.8408 19.8002 13.7073Z"
+                    fill="black" />
+            </svg>
+        </div>
+    </div>
+    <div class="overlay"></div>
+    <!-- svg   -->
+    <div class="svg-div">
+        <svg id="close-menu" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 1L17 17" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M1 17L17 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <svg id="nav" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M6.29274 19.8002L15.6316 10.4607C15.7651 10.3273 15.832 10.1738 15.832 10.0001C15.832 9.82645 15.7651 9.67266 15.6316 9.53915L6.29274 0.200471C6.15895 0.0666833 6.00544 0 5.83171 0C5.65806 0 5.50433 0.0668939 5.37083 0.200471L4.3691 1.20226C4.23553 1.33584 4.16877 1.48956 4.16877 1.66322C4.16877 1.83688 4.23553 1.9906 4.3691 2.12418L12.2449 10.0001L4.36861 17.8763C4.23504 18.0098 4.1687 18.1636 4.1687 18.337C4.1687 18.5109 4.23546 18.6647 4.36861 18.7982L5.37076 19.8001C5.50426 19.9336 5.65806 19.9999 5.83164 19.9999C6.00544 20 6.15916 19.9337 6.29274 19.8002Z"
+                fill="black" />
+        </svg>
+        <svg id="menu-mb" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+        <svg id="play" width="22" height="29" viewBox="0 0 22 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M21.415 12.5732L2.418 0.330109C1.291 -0.276891 0 -0.213881 0 1.96512V26.0732C0 28.0652 1.385 28.3792 2.418 27.7082L21.415 15.4651C22.197 14.6661 22.197 13.3722 21.415 12.5732Z"
+                fill="#454545" />
+        </svg>
+        <svg id="tlhd1" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7920_146)">
+                <path
+                    d="M53.0899 42.2469C52.7608 42.1104 52.3821 42.1858 52.1301 42.4376L42.506 52.0618C42.2541 52.3137 42.1788 52.6925 42.3152 53.0216C42.4514 53.3507 42.7727 53.5652 43.1288 53.5652H52.753C53.2394 53.5652 53.6337 53.171 53.6337 52.6845V43.0604C53.6335 42.7042 53.419 42.3831 53.0899 42.2469ZM45.2546 51.804L51.8721 45.1865V51.804H45.2546Z"
+                    fill="white" />
+                <path
+                    d="M59.4565 28.1306C59.1274 27.9942 58.7487 28.0695 58.4967 28.3213L55.8592 30.9589V13.0255C55.8592 12.5391 55.4648 12.1449 54.9785 12.1449H48.212L50.6682 9.68861C50.6686 9.68826 50.6689 9.68779 50.6693 9.68744L53.036 7.32072C53.5431 6.81365 53.8223 6.13911 53.8223 5.42192C53.8223 4.70474 53.5431 4.03044 53.036 3.52313L50.2992 0.78633C49.7921 0.279258 49.1176 0 48.4004 0C47.6832 0 47.0088 0.279258 46.5016 0.78633L44.1337 3.15422L41.2725 6.01548L35.1432 12.1447H7.80705V3.43243C7.80705 2.94598 7.41271 2.55176 6.92638 2.55176C3.10723 2.552 0 5.659 0 9.47838V46.8831C0 46.9481 0.00750002 47.0114 0.0208594 47.0723C0.1425 48.6929 0.843635 50.1987 2.01539 51.3417C3.2679 52.5633 4.9213 53.236 6.67115 53.236H33.5819L28.5136 58.3043C28.2618 58.5562 28.1865 58.9349 28.3228 59.2641C28.459 59.5931 28.7803 59.8077 29.1364 59.8077H59.1194C59.6058 59.8077 60.0001 59.4135 60.0001 58.927V28.9442C60.0001 28.5881 59.7854 28.2668 59.4565 28.1306ZM47.7473 2.03192C48.1073 1.67168 48.6938 1.67168 49.0538 2.03192L51.7908 4.76884C52.151 5.12895 52.151 5.71525 51.7908 6.07548L50.0457 7.82064L46.002 3.77708L47.7473 2.03192ZM44.7566 5.02255L48.8001 9.06599L47.1842 10.6819L43.1409 6.63845L44.7566 5.02255ZM58.239 38.8398H56.6142C56.1278 38.8398 55.7335 39.234 55.7335 39.7204C55.7335 40.2069 56.1278 40.6011 56.6142 40.6011H58.239V43.2549H56.6142C56.1278 43.2549 55.7335 43.6491 55.7335 44.1356C55.7335 44.622 56.1278 45.0163 56.6142 45.0163H58.239V47.67H56.6142C56.1278 47.67 55.7335 48.0642 55.7335 48.5506C55.7335 49.0371 56.1278 49.4313 56.6142 49.4313H58.239V52.0851H56.6142C56.1278 52.0851 55.7335 52.4795 55.7335 52.9658C55.7335 53.4523 56.1278 53.8465 56.6142 53.8465H58.239V58.0467H31.2624L40.1579 49.1513C40.5018 48.8073 40.5018 48.2498 40.1579 47.9059C40.1184 47.8664 40.076 47.8322 40.0316 47.8017C39.6887 47.5668 39.2169 47.6014 38.9123 47.9059L35.3432 51.4749H6.67126C4.00032 51.4749 1.85016 49.3897 1.76555 46.7236C1.77059 46.5562 1.7836 46.3903 1.80446 46.2262C1.80457 46.2253 1.80469 46.2243 1.80481 46.2234C1.81465 46.1455 1.82649 46.0679 1.83996 45.9908C1.84149 45.982 1.84313 45.9732 1.84465 45.9644C1.85696 45.8956 1.87078 45.8272 1.8859 45.759C1.89012 45.74 1.89457 45.721 1.89903 45.7022C1.91239 45.6445 1.9268 45.5872 1.94227 45.5301C1.95071 45.4992 1.9595 45.4686 1.96852 45.4378C1.98141 45.393 1.99477 45.3484 2.00895 45.3042C2.02313 45.26 2.03825 45.2163 2.0536 45.1726C2.06426 45.142 2.07481 45.1114 2.08629 45.0811C2.10774 45.0234 2.13047 44.9663 2.15391 44.9097C2.16059 44.8934 2.16715 44.8769 2.17407 44.8606C2.20418 44.7903 2.23547 44.7208 2.26852 44.6522C2.26993 44.6492 2.27122 44.6463 2.27262 44.6434C2.96145 43.2179 4.28626 42.1551 5.87614 41.8254C5.8806 41.8244 5.88505 41.8234 5.8895 41.8224C5.96239 41.8075 6.03599 41.7948 6.11005 41.7829C6.12236 41.7809 6.13466 41.7785 6.1472 41.7766C6.21411 41.7664 6.28173 41.7584 6.34935 41.7508C6.36833 41.7487 6.3872 41.7458 6.4063 41.7439C6.47158 41.7373 6.53743 41.733 6.60329 41.7289C6.62415 41.7276 6.64501 41.7254 6.66587 41.7243C6.75212 41.72 6.83908 41.7178 6.92638 41.7178C7.41271 41.7178 7.80705 41.3236 7.80705 40.8371V34.4517C7.80705 33.9652 7.41271 33.571 6.92638 33.571C6.44005 33.571 6.04571 33.9652 6.04571 34.4517V40.0119C4.5586 40.2 3.17825 40.8632 2.08981 41.9261C1.97532 42.0379 1.8668 42.1542 1.7611 42.2723V9.47838C1.7611 6.9306 3.61571 4.80751 6.0456 4.38821V13.0255V30.9291C6.0456 31.4155 6.43993 31.8099 6.92626 31.8099C7.41259 31.8099 7.80693 31.4156 7.80693 30.9292V13.9062H33.382L28.5135 18.7746C28.1696 19.1187 28.1696 19.6762 28.5135 20.0201C28.8575 20.3639 29.4151 20.3639 29.7589 20.0201L36.1307 13.6483C36.1305 13.6484 36.131 13.648 36.1307 13.6483L41.8952 7.8838L45.9385 11.9274L45.4641 12.4017C45.4638 12.4021 45.4633 12.4024 45.463 12.4028L27.7058 30.1603L23.6623 26.1168L27.1625 22.6166C27.5064 22.2726 27.5064 21.7151 27.1625 21.3712C26.8185 21.0273 26.261 21.0273 25.9171 21.3712L21.7941 25.4941C21.7721 25.5161 21.7514 25.5394 21.7321 25.5633C21.7257 25.5713 21.7199 25.5799 21.7138 25.5882C21.7014 25.6047 21.6892 25.6213 21.6779 25.6387C21.6714 25.6488 21.6656 25.6591 21.6595 25.6695C21.6497 25.6859 21.6404 25.7025 21.6318 25.7195C21.6262 25.7306 21.6211 25.7417 21.616 25.7532C21.6081 25.7704 21.6009 25.788 21.5942 25.8056C21.5918 25.8118 21.5888 25.8176 21.5866 25.8238L19.8708 30.6842L18.7011 33.9981C18.6856 34.0422 18.6744 34.087 18.6661 34.1321H15.7374C15.251 34.1321 14.8567 34.5263 14.8567 35.0128C14.8567 35.4992 15.251 35.8934 15.7374 35.8934H40.1258C40.6122 35.8934 41.0064 35.4992 41.0064 35.0128C41.0064 34.5263 40.6122 34.1321 40.1258 34.1321H22.6281L27.9988 32.2362C28.0033 32.2346 28.0075 32.2324 28.012 32.2307C28.0328 32.223 28.0533 32.2143 28.0736 32.2051C28.0817 32.2013 28.0898 32.1978 28.0976 32.1939C28.1187 32.1834 28.1395 32.1718 28.1599 32.1594C28.1664 32.1554 28.1732 32.1517 28.1797 32.1476C28.2009 32.134 28.2215 32.1192 28.2418 32.1035C28.2468 32.0996 28.2521 32.0962 28.257 32.0922C28.2815 32.0725 28.3055 32.0513 28.3283 32.0286L46.4506 13.9063H54.0977V32.7203L41.5005 45.3177C41.1566 45.6617 41.1566 46.2192 41.5005 46.5631C41.522 46.5846 41.5443 46.6047 41.5674 46.6236C41.7289 46.7552 41.9261 46.8211 42.1232 46.8211C42.3204 46.8211 42.5177 46.7552 42.6791 46.6236C42.7022 46.6049 42.7245 46.5846 42.746 46.5631C42.7457 46.5634 42.7463 46.5628 42.746 46.5631L58.239 31.07V38.8398ZM26.095 31.0402L23.5724 31.9307L21.8917 30.25L22.7822 27.7274L26.095 31.0402Z"
+                    fill="white" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7920_146">
+                    <rect width="60" height="60" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="tlhd2" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7920_150)">
+                <path
+                    d="M49.2057 7.89089C47.8959 7.53827 46.5263 7.71909 45.3499 8.39995C42.925 9.8035 42.0849 12.9223 43.4768 15.3524C44.1518 16.5308 45.2445 17.3739 46.5537 17.7264C46.9914 17.8442 47.4354 17.9025 47.877 17.9025C48.757 17.9025 49.6263 17.6708 50.4096 17.2174C52.8345 15.8139 53.6747 12.6951 52.2828 10.265C51.6077 9.08643 50.5148 8.24338 49.2057 7.89089ZM49.529 15.696C48.76 16.1408 47.8656 16.2591 47.0105 16.029C46.1561 15.799 45.4429 15.2484 45.0019 14.4787C44.0896 12.8858 44.6405 10.8415 46.2302 9.92128C46.7424 9.62491 47.3104 9.4735 47.8853 9.4735C48.1734 9.4735 48.4632 9.51147 48.7484 9.58823C49.6028 9.81827 50.3163 10.3689 50.7572 11.1385C51.6697 12.7316 51.1187 14.7759 49.529 15.696Z"
+                    fill="white" />
+                <path
+                    d="M59.3133 15.4893L57.6789 14.081C57.8077 13.1119 57.7932 12.14 57.6358 11.1803L59.1758 9.85887C59.8571 9.27422 60.0281 8.28469 59.5822 7.50598L58.1683 5.03789C57.7203 4.25602 56.7787 3.90645 55.9295 4.2068L53.8976 4.92504C53.1298 4.33547 52.2854 3.8666 51.3767 3.52535L51.01 1.52965C50.8474 0.643125 50.0761 0 49.1766 0C49.1768 0 49.1765 0 49.1766 0L46.3365 0.000351563C45.4389 0.000585938 44.6663 0.642305 44.4995 1.52602L44.0975 3.65602C43.2127 4.02703 42.3617 4.53996 41.6194 5.15004L39.716 4.47645C38.8689 4.17691 37.9269 4.52496 37.4761 5.30496L36.0502 7.77328C35.6003 8.55199 35.7673 9.54223 36.4472 10.1279L38.0817 11.5362C37.953 12.5052 37.9674 13.477 38.1249 14.4369L36.5849 15.7583C35.9036 16.343 35.7326 17.3325 36.1785 18.1112L37.5922 20.5792C38.0401 21.3611 38.9813 21.7109 39.831 21.4104L41.8629 20.6922C42.6309 21.2817 43.4753 21.7506 44.3839 22.0918L44.7506 24.0878C44.9134 24.9741 45.6848 25.6172 46.5844 25.6172L49.4241 25.6168C50.3217 25.6166 51.0942 24.9749 51.261 24.0911L51.663 21.9611C52.5474 21.5899 53.399 21.0771 54.141 20.467L56.0449 21.1406C56.8919 21.4404 57.834 21.0918 58.2843 20.3121L59.7104 17.8437C60.1601 17.0651 59.993 16.075 59.3133 15.4893ZM58.1883 16.9644L56.7623 19.4329C56.7353 19.4796 56.6801 19.5007 56.6311 19.4836L54.2451 18.6393C53.9386 18.5307 53.5974 18.6004 53.358 18.82C52.5583 19.5531 51.6127 20.125 50.5922 20.4923C50.2992 20.5977 50.0839 20.8504 50.0261 21.1563L49.5338 23.7652C49.5235 23.8195 49.4773 23.859 49.4239 23.859L46.5844 23.8594C46.5331 23.8594 46.489 23.8218 46.4794 23.77L46.0202 21.27C45.9613 20.9501 45.7305 20.6886 45.4203 20.5907C44.3788 20.262 43.4314 19.7372 42.6044 19.031C42.3308 18.8222 42.0429 18.7688 41.7407 18.8708L39.2451 19.7529C39.1962 19.7704 39.1436 19.7508 39.1176 19.7054L37.704 17.2375C37.6765 17.1896 37.6872 17.1285 37.7296 17.0921L39.656 15.4391C39.9016 15.2284 40.0114 14.8998 39.9421 14.5838C39.7083 13.5183 39.691 12.4301 39.8904 11.3493C39.9472 11.042 39.8365 10.7277 39.5999 10.5239L37.5946 8.79621C37.5538 8.76105 37.5445 8.7007 37.5724 8.65254L38.9983 6.18422C39.0252 6.13758 39.0804 6.11637 39.1295 6.13336L41.5156 6.9777C41.8218 7.08598 42.1632 7.01648 42.4028 6.79688C43.2022 6.06387 44.1479 5.49152 45.1682 5.12461C45.4613 5.01926 45.6767 4.7666 45.7345 4.46063L46.2269 1.85168C46.2371 1.7973 46.2834 1.75781 46.3368 1.75781H49.1765C49.2277 1.75781 49.2717 1.79531 49.2811 1.84723L49.7405 4.34719C49.7994 4.66711 50.0302 4.92856 50.3404 5.02652C51.3821 5.35535 52.3295 5.88 53.1563 6.58617C53.3949 6.78973 53.724 6.8509 54.02 6.74637L56.5156 5.86418C56.5651 5.84684 56.6171 5.86652 56.6431 5.91176L58.0567 8.37973C58.0842 8.42754 58.0735 8.48871 58.0311 8.52504L56.1047 10.1781C55.8591 10.3888 55.7493 10.7174 55.8186 11.0334C56.0522 12.0987 56.0697 13.1869 55.8701 14.2679C55.8134 14.5752 55.924 14.8895 56.1606 15.0933L58.166 16.821C58.2066 16.856 58.216 16.9165 58.1883 16.9644Z"
+                    fill="white" />
+                <path
+                    d="M12.7518 31.6553C12.7514 30.0942 11.4559 28.7143 9.87116 28.7215L9.3764 28.7202L9.37277 24.3244C9.37148 22.9895 7.28952 23.3043 7.61519 24.5489L7.61859 28.7156C6.77706 28.7134 5.93542 28.7112 5.0939 28.7089L5.08136 13.6452C5.08124 13.4895 5.03976 13.3365 4.96124 13.2022L2.86828 9.6232L2.8671 4.9023L9.81585 4.93465L9.81702 9.59895L7.72535 13.1945C7.64706 13.3289 7.60593 13.4816 7.60605 13.6371L7.61085 19.4318C7.31671 20.6549 9.36995 20.8711 9.36878 19.6386L9.3641 13.8732L11.4556 10.2779C11.5338 10.1436 11.5749 9.99105 11.5749 9.83578L11.5726 0.878672C11.5726 0.425391 11.154 0 10.6911 0L1.98456 0.0254297C1.50796 0.0267187 1.10906 0.425508 1.10824 0.902344L1.11058 9.86168C1.11058 10.0175 1.15206 10.1706 1.2307 10.3051L3.32378 13.8844L3.33609 28.7043L2.84062 28.703C-0.581369 28.7128 -1.01743 33.9919 2.34773 34.5788L2.31913 52.1C2.31152 57.467 10.3729 57.4261 10.3802 52.1208L10.4089 34.5479C11.7415 34.287 12.7523 33.0882 12.7518 31.6553ZM2.86663 3.14449L2.86628 1.78066L9.81492 1.76027L9.81527 3.17684L2.86663 3.14449ZM6.36035 54.4736C5.10796 54.4736 4.07519 53.3299 4.07695 52.103L4.10554 34.6184L8.65101 34.6051L8.62241 52.1183C8.62066 53.4132 7.60581 54.4699 6.36035 54.4736ZM9.86742 32.8437L2.84156 32.8642C1.42019 32.8642 1.43249 30.4649 2.84085 30.4609L9.8714 30.4793C11.2817 30.4793 11.2918 32.8395 9.86742 32.8437Z"
+                    fill="white" />
+                <path
+                    d="M56.2693 49.8185L56.2676 45.9324C56.265 39.5523 53.3838 33.5994 48.3631 29.6001C47.8617 29.2006 47.0156 29.1601 46.4727 29.5099C44.5547 28.2077 42.4532 27.2629 40.2067 26.6947C40.2953 26.2231 40.1998 25.5742 39.7328 25.3316C36.9367 23.8789 33.5986 23.8801 30.8039 25.3353C30.337 25.5783 30.2421 26.228 30.3312 26.6996C29.3004 26.9612 28.3001 27.3018 27.334 27.7202L27.4201 17.3718C31.0011 16.4837 32.8924 14.1699 32.9026 10.6436C32.914 6.73778 30.5954 2.24025 27.5095 0.182194C26.7635 -0.119798 26.308 0.123014 26.143 0.910866L26.1217 8.21587C26.0896 8.6088 25.8807 8.82513 25.4952 8.86497L21.7884 8.84646C21.442 8.8447 21.1611 8.54915 21.1622 8.18739L21.1834 0.882272C21.0237 0.0948897 20.5704 -0.151087 19.8233 0.144343C16.7243 2.17239 14.3787 6.6479 14.3673 10.5547C14.3571 14.0778 16.2328 16.4089 19.8042 17.333L19.7071 31.927C16.2287 35.7493 14.2843 40.7056 14.2866 45.95L14.2882 49.8262C10.8225 50.8843 11.4927 56.1898 15.1978 56.1898C17.7902 56.1898 20.2145 56.9606 22.4775 58.1758C24.7499 59.3698 27.3086 60.0009 29.8772 60.0009H29.8839L40.6822 59.9963C43.2533 59.9951 45.8139 59.362 48.0871 58.1651C50.348 56.936 52.7708 56.174 55.3637 56.173C59.0184 56.1716 59.7927 50.8476 56.2693 49.8185ZM45.7341 31.1351L45.7384 41.4426C45.7386 41.928 46.132 42.3212 46.6173 42.3212C47.1028 42.3209 47.4965 41.9273 47.4962 41.4419L47.4919 31.1561C51.9533 34.8175 54.5074 40.1867 54.5099 45.9332L54.5116 49.681H47.4999L47.4982 46.1137C47.498 45.6283 47.1046 45.2351 46.6193 45.2351C46.6194 45.2351 46.6192 45.2351 46.6193 45.2351C46.1337 45.2354 45.7402 45.629 45.7404 46.1144L45.7419 49.6811H40.2165L40.2076 28.5135C42.1888 29.0664 44.0419 29.9456 45.7341 31.1351ZM38.449 26.665L38.4587 49.6809H32.0988L32.0891 26.6676C34.1134 25.7791 36.4239 25.7782 38.449 26.665ZM30.3409 49.681H24.8156L24.8078 31.1439C26.4807 29.9657 28.362 29.0701 30.332 28.5184L30.3409 49.681ZM16.1252 10.5598C16.1331 7.85482 17.5004 4.73786 19.4202 2.7581L19.4045 8.18236C19.4006 9.51138 20.4662 10.5978 21.7799 10.6044L25.4866 10.6229C26.768 10.6229 27.876 9.49931 27.8796 8.22103L27.8954 2.80321C29.8038 4.80279 31.1529 7.93345 31.1449 10.6387C31.1366 13.5182 29.5802 15.2057 26.387 15.7974C25.9731 15.8741 25.6717 16.2334 25.6682 16.6543L25.5688 28.5908C25.0567 28.8764 24.5565 29.1868 24.0676 29.5194C23.5247 29.17 22.6784 29.211 22.1775 29.6111C21.9384 29.8019 21.7058 29.9984 21.4765 30.198L21.5667 16.6382C21.5694 16.2158 21.2713 15.8508 20.8564 15.7699C17.6644 15.1455 16.1168 13.4414 16.1252 10.5598ZM23.0498 31.1663L23.0577 49.6809H16.0459L16.0443 45.9493C16.042 40.2029 18.5915 34.8315 23.0498 31.1663ZM56.4483 53.9551C56.1619 54.2516 55.7763 54.4149 55.3629 54.4151C52.4889 54.4163 49.7808 55.2603 47.2681 56.6097C45.2462 57.6744 42.9687 58.2377 40.6815 58.2385L29.8832 58.2431C29.8809 58.2431 29.8793 58.2431 29.8772 58.2431C27.5924 58.243 25.3163 57.6818 23.2951 56.6197C20.8606 55.3177 18.0088 54.2758 15.1978 54.432C13.2285 54.432 13.2668 51.4395 15.2592 51.4387H23.937H31.22H39.3377H46.6209H55.2989C56.5381 51.5126 57.4159 52.9536 56.4483 53.9551Z"
+                    fill="white" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7920_150">
+                    <rect width="60" height="60" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="tlhd3" width="54" height="61" viewBox="0 0 54 61" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7920_156)">
+                <path
+                    d="M42.9919 25.5692C42.9919 16.5375 35.6405 9.19922 26.6219 9.19922C17.6033 9.19922 10.252 16.5375 10.252 25.5692C10.252 34.5877 17.5902 41.9391 26.6219 41.9391C35.6536 41.9391 42.9919 34.5877 42.9919 25.5692ZM26.6219 39.8256C18.7586 39.8256 12.3524 33.4325 12.3524 25.556C12.3524 17.6796 18.7586 11.2996 26.6219 11.2996C34.4853 11.2996 40.8915 17.6927 40.8915 25.5692C40.8915 33.4456 34.4853 39.8256 26.6219 39.8256Z"
+                    fill="white" />
+                <path
+                    d="M46.6813 42.5037C47.272 42.2017 47.7971 41.8079 48.204 41.2565C49.2674 39.7994 49.0179 37.8959 48.7817 36.0449C48.6241 34.8503 48.4666 33.6032 48.7423 32.7631C48.9917 31.9754 49.8319 31.0959 50.6326 30.2557C51.8797 28.943 53.2844 27.4596 53.2844 25.5823C53.2844 23.7051 51.8929 22.1955 50.6458 20.8827C49.845 20.0294 49.0048 19.163 48.7554 18.3754C48.4797 17.5352 48.6373 16.2881 48.7948 15.0935C49.0311 13.2425 49.2674 11.339 48.2172 9.8819C47.1539 8.41162 45.2504 8.05718 43.4125 7.70274C42.231 7.47957 41.0102 7.25641 40.3144 6.74444C39.6187 6.24559 39.0411 5.16914 38.4766 4.11894C37.6233 2.54365 36.6388 0.758313 34.8928 0.180705C33.2125 -0.370649 31.4928 0.443254 29.8256 1.2309C28.7098 1.756 27.5677 2.29423 26.6488 2.29423C25.7298 2.29423 24.5877 1.756 23.4719 1.2309C21.8047 0.443254 20.085 -0.370649 18.4047 0.180705C16.6456 0.745186 15.7267 2.46488 14.8209 4.11894C14.2564 5.15601 13.6657 6.24559 12.9831 6.74444C12.2742 7.25641 11.0665 7.4927 9.88498 7.70274C8.04714 8.04406 6.14365 8.41162 5.08033 9.8819C4.017 11.339 4.26643 13.2425 4.50272 15.0935C4.66025 16.2881 4.81778 17.5352 4.5421 18.3754C4.29268 19.163 3.45252 20.0426 2.65175 20.8827C1.40464 22.1955 0 23.6789 0 25.5561C0 27.4333 1.41777 28.9167 2.65175 30.2295C3.45252 31.0828 4.29268 31.9492 4.5421 32.7368C4.81778 33.577 4.66025 34.8241 4.50272 36.0187C4.26643 37.8697 4.03013 39.7731 5.08033 41.2303C5.48728 41.7816 6.01238 42.1886 6.60311 42.4774L0.87954 52.3886C0.669501 52.7562 0.695755 53.2157 0.958305 53.557C1.22085 53.8983 1.65406 54.0427 2.06101 53.9377L10.5151 51.6666L12.7862 60.1207C12.8912 60.5277 13.2456 60.8296 13.6657 60.8952C13.7182 60.8952 13.7576 60.9084 13.797 60.9084C14.1645 60.9084 14.519 60.7114 14.7028 60.3833L20.0719 51.0759C21.214 50.9446 22.3692 50.4064 23.485 49.8813C24.6009 49.3562 25.743 48.818 26.6619 48.818C27.5808 48.818 28.7229 49.3562 29.8387 49.8813C30.9546 50.4064 32.1098 50.9577 33.2519 51.0759L38.621 60.3833C38.8048 60.7114 39.1592 60.9084 39.5268 60.9084C39.5662 60.9084 39.6187 60.9084 39.6581 60.8952C40.0781 60.8427 40.4195 60.5408 40.5376 60.1207L42.8087 51.6666L51.2627 53.9377C51.6697 54.0427 52.1029 53.8983 52.3655 53.557C52.628 53.2157 52.6543 52.7562 52.4442 52.3886L46.6813 42.5037ZM14.112 57.1539L12.2348 50.1307C12.0904 49.5662 11.5128 49.238 10.9483 49.3824L3.92511 51.2597L8.59849 43.16C9.00544 43.2519 9.42552 43.3307 9.8456 43.4094C11.0271 43.6326 12.2479 43.8558 12.9437 44.3677C13.6394 44.8666 14.217 45.943 14.7815 46.9932C15.5429 48.3979 16.3962 49.96 17.814 50.6952L14.112 57.1539ZM26.6225 46.7307C25.231 46.7307 23.8657 47.3739 22.553 47.9909C21.2534 48.6079 19.9144 49.238 19.0348 48.9492C18.0765 48.6342 17.3545 47.2952 16.6456 46.0087C15.963 44.7616 15.2672 43.4751 14.1908 42.6874C13.1012 41.8998 11.6441 41.6241 10.2394 41.3616C8.80853 41.0859 7.32512 40.8102 6.73439 40.0226C6.16991 39.248 6.35369 37.7515 6.53748 36.3206C6.72126 34.8897 6.90505 33.4194 6.48497 32.1198C6.07802 30.8858 5.08033 29.8225 4.12202 28.8117C3.09808 27.7353 2.03476 26.6194 2.03476 25.5823C2.03476 24.5453 3.09808 23.4294 4.12202 22.353C5.09346 21.329 6.09114 20.2789 6.48497 19.0449C6.90505 17.7453 6.72126 16.275 6.53748 14.8441C6.35369 13.4001 6.16991 11.9167 6.73439 11.1421C7.312 10.3414 8.7954 10.0657 10.2394 9.80314C11.6441 9.54059 13.1012 9.26491 14.1908 8.47726C15.2672 7.70274 15.963 6.40312 16.6456 5.15601C17.3545 3.8564 18.0765 2.53052 19.0348 2.21546C19.9275 1.92666 21.2665 2.55678 22.553 3.17377C23.8657 3.79076 25.231 4.434 26.6225 4.434C28.014 4.434 29.3793 3.79076 30.692 3.17377C31.9916 2.55678 33.3306 1.92666 34.2102 2.21546C35.1685 2.53052 35.8905 3.86952 36.5994 5.15601C37.282 6.40312 37.9778 7.68961 39.0542 8.47726C40.1438 9.26491 41.6009 9.54059 43.0056 9.80314C44.4365 10.0788 45.9199 10.3545 46.5106 11.1421C47.0751 11.9167 46.8913 13.4132 46.7075 14.8441C46.5237 16.275 46.3399 17.7453 46.76 19.0449C47.167 20.2789 48.1647 21.3422 49.123 22.353C50.1469 23.4294 51.2102 24.5453 51.2102 25.5823C51.2102 26.6194 50.1469 27.7353 49.123 28.8117C48.1515 29.8356 47.1538 30.8858 46.76 32.1198C46.3399 33.4194 46.5237 34.8897 46.7075 36.3206C46.8913 37.7646 47.0751 39.248 46.5106 40.0226C45.933 40.8233 44.4496 41.099 43.0056 41.3616C41.6009 41.6241 40.1438 41.8998 39.0542 42.6874C37.9778 43.462 37.282 44.7616 36.5994 46.0087C35.8905 47.3083 35.1685 48.6342 34.2102 48.9492C33.3175 49.238 31.9785 48.6079 30.692 47.9909C29.3793 47.3739 28.014 46.7307 26.6225 46.7307ZM42.2967 49.3824C41.7322 49.238 41.1546 49.5662 41.0102 50.1307L39.133 57.1539L35.4179 50.7214C36.8225 49.9994 37.6496 48.4898 38.4503 47.0195C39.0148 45.9824 39.6056 44.8928 40.2882 44.394C40.9971 43.882 42.2048 43.6457 43.3863 43.4357C43.8063 43.3569 44.2264 43.2782 44.6334 43.1863L49.3068 51.2859L42.2967 49.3824Z"
+                    fill="white" />
+                <path
+                    d="M36.4677 19.1373C36.0607 18.7303 35.3911 18.7303 34.9842 19.1373L24.3509 29.7705L18.2729 23.6925C17.866 23.2855 17.1966 23.2855 16.7896 23.6925C16.3827 24.0994 16.3827 24.7689 16.7896 25.1759L23.6158 32.0022C23.8127 32.1991 24.0753 32.3041 24.3641 32.3041C24.6529 32.3041 24.9154 32.1991 25.1123 32.0022L36.4677 20.6207C36.8746 20.2137 36.8746 19.5442 36.4677 19.1373Z"
+                    fill="white" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7920_156">
+                    <rect width="54" height="61" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="update-mb" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M43.2227 21.792L43.2129 21.7529L37.7344 7.83203C37.4903 7.0459 36.7627 6.50391 35.9375 6.50391H13.7305C12.9004 6.50391 12.1631 7.05566 11.9288 7.85156L6.80668 21.6309L6.79203 21.665L6.78227 21.7041C6.71879 21.9434 6.69926 22.1875 6.73344 22.4268C6.72856 22.5049 6.72367 22.583 6.72367 22.6611V40.5273C6.72496 41.3143 7.03816 42.0687 7.59463 42.6251C8.1511 43.1816 8.90546 43.4948 9.69242 43.4961H40.3174C41.9532 43.4961 43.2862 42.1631 43.2911 40.5273V22.6611C43.2911 22.5977 43.2911 22.5342 43.2862 22.4805C43.3057 22.2412 43.2862 22.0117 43.2227 21.792ZM28.7793 19.6924L28.7647 20.459C28.7256 22.6514 27.212 24.126 25 24.126C23.9209 24.126 22.9932 23.7793 22.3243 23.1201C21.6553 22.4609 21.2891 21.543 21.2696 20.459L21.2549 19.6924H11.2061L15.0879 10.2539H34.5801L38.5694 19.6924H28.7793ZM10.4688 23.4424H18.1495C19.336 26.2305 21.8604 27.876 25.0049 27.876C26.6504 27.876 28.1788 27.417 29.4141 26.5479C30.4981 25.7861 31.3428 24.7217 31.8897 23.4424H39.5313V39.7461H10.4688V23.4424Z"
+                fill="#B1B1B1" />
+        </svg>
+        <svg id="fb" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M5.87988 15V8.29102H3.63281V5.625H5.87988V3.52441C5.87988 1.24219 7.27441 0 9.31055 0C10.2861 0 11.124 0.0732422 11.3672 0.105469V2.49023H9.95508C8.84766 2.49023 8.63379 3.01758 8.63379 3.78809V5.625H11.1328L10.79 8.29102H8.63379V15"
+                fill="currentColor" />
+        </svg>
+        <svg id="tt" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7922_172)">
+                <path
+                    d="M7.83161 0.0126563C8.64957 0 9.46286 0.0075 10.2752 0C10.3244 0.956719 10.6685 1.93125 11.3688 2.60766C12.0677 3.30094 13.0563 3.61828 14.0182 3.72563V6.24234C13.1168 6.21281 12.2111 6.02531 11.3932 5.63719C11.0369 5.47594 10.705 5.26828 10.3802 5.05594C10.376 6.88219 10.3877 8.70609 10.3685 10.5248C10.3197 11.3986 10.0314 12.2681 9.52332 12.9881C8.70582 14.1867 7.28692 14.9681 5.82957 14.9925C4.93567 15.0436 4.0427 14.7998 3.28098 14.3508C2.01864 13.6064 1.13036 12.2437 1.00098 10.7812C0.985981 10.4686 0.980825 10.1564 0.993481 9.85125C1.10598 8.66203 1.69426 7.52437 2.60739 6.75047C3.64239 5.84906 5.09223 5.41969 6.44973 5.67375C6.46239 6.59953 6.42536 7.52437 6.42536 8.45016C5.8052 8.24953 5.08051 8.30578 4.53864 8.68219C4.14301 8.93859 3.84254 9.33141 3.68598 9.77578C3.55661 10.0927 3.59364 10.4447 3.60114 10.7812C3.74973 11.8069 4.73598 12.6689 5.78879 12.5756C6.48676 12.5681 7.15567 12.1631 7.51942 11.5702C7.63707 11.3625 7.76879 11.1502 7.77583 10.9059C7.83723 9.78797 7.81286 8.67469 7.82036 7.55672C7.82551 5.03719 7.81286 2.52469 7.83207 0.013125L7.83161 0.0126563Z"
+                    fill="currentColor" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7922_172">
+                    <rect width="15" height="15" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="yt" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M14.2337 3.98597C14.0716 3.38353 13.5966 2.90863 12.9943 2.74641C11.8938 2.44531 7.49202 2.44531 7.49202 2.44531C7.49202 2.44531 3.09036 2.44531 1.98993 2.73499C1.39915 2.89704 0.912579 3.38361 0.75053 3.98597C0.460938 5.08632 0.460938 7.3683 0.460938 7.3683C0.460938 7.3683 0.460938 9.66179 0.75053 10.7506C0.91275 11.353 1.38757 11.8279 1.99001 11.9901C3.10195 12.2913 7.49219 12.2913 7.49219 12.2913C7.49219 12.2913 11.8938 12.2913 12.9943 12.0016C13.5967 11.8395 14.0716 11.3646 14.2338 10.7622C14.5234 9.66179 14.5234 7.37989 14.5234 7.37989C14.5234 7.37989 14.5349 5.08632 14.2337 3.98597ZM6.09057 9.47648V5.26013L9.75091 7.3683L6.09057 9.47648Z"
+                fill="currentColor" />
+        </svg>
+        <svg id="in" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7922_182)">
+                <path
+                    d="M13.4893 0.470703H1.50805C1.5043 0.470703 1.50008 0.470703 1.49539 0.470703C0.933359 0.470703 0.477266 0.922578 0.470703 1.48273V13.5165C0.477266 14.0771 0.933359 14.5295 1.49539 14.5295C1.50008 14.5295 1.5043 14.5295 1.50898 14.5295H13.4879C13.4916 14.5295 13.4963 14.5295 13.501 14.5295C14.0635 14.5295 14.5205 14.078 14.5295 13.5174V13.5165V1.48367C14.5205 0.922578 14.0635 0.470703 13.5005 0.470703C13.4959 0.470703 13.4916 0.470703 13.487 0.470703H13.4893ZM4.64023 12.451H2.55242V5.74274H4.64023V12.451ZM3.5968 4.82492C2.92883 4.82492 2.38789 4.28352 2.38789 3.61602C2.38789 2.94852 2.9293 2.40711 3.5968 2.40711C4.2643 2.40711 4.8057 2.94805 4.8057 3.61555C4.8057 3.61602 4.8057 3.61648 4.8057 3.61742C4.8057 4.28445 4.26477 4.82539 3.59773 4.82539C3.59727 4.82539 3.5968 4.82539 3.59633 4.82539L3.5968 4.82492ZM12.4477 12.451H10.366V9.18899C10.366 8.41086 10.3501 7.41008 9.28133 7.41008C8.1957 7.41008 8.03024 8.25664 8.03024 9.1318V12.4515H5.94852V5.7432H7.9482V6.65773H7.97539C8.36352 6.00383 9.0657 5.57258 9.86867 5.57258C9.89727 5.57258 9.92539 5.57305 9.95352 5.57398H9.9493C12.0587 5.57398 12.4487 6.96242 12.4487 8.76945V12.4515L12.4477 12.451Z"
+                    fill="currentColor" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7922_182">
+                    <rect width="15" height="15" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="map" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7922_186)">
+                <path
+                    d="M8 1C5.5 1 3.5 3 3.5 5.45C3.5 9.15 7.5 12.3 7.7 12.4C7.8 12.45 7.9 12.5 8 12.5C8.1 12.5 8.2 12.45 8.3 12.4C8.5 12.25 12.5 9.15 12.5 5.45C12.5 3 10.5 1 8 1ZM8 7C7.15 7 6.5 6.35 6.5 5.5C6.5 4.65 7.15 4 8 4C8.85 4 9.5 4.65 9.5 5.5C9.5 6.35 8.85 7 8 7Z"
+                    fill="white" stroke="white" stroke-width="0.5" />
+                <path
+                    d="M14.9499 14.3L12.9499 10.3C12.8499 10.1 12.6999 10 12.4999 10H11.8999C10.6999 11.8 9.19992 13 8.89992 13.2C8.64992 13.4 8.34992 13.5 7.99992 13.5C7.64992 13.5 7.34992 13.4 7.09992 13.2C6.84992 13 5.29992 11.8 4.09992 10H3.49992C3.29992 10 3.14992 10.1 3.04992 10.3L1.04992 14.3C0.949923 14.45 0.999923 14.65 1.04992 14.8C1.09992 14.95 1.34992 15 1.49992 15H14.4999C14.6499 15 14.8499 14.9 14.9499 14.75C15.0499 14.6 14.9999 14.45 14.9499 14.3Z"
+                    fill="white" stroke="white" stroke-width="0.5" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7922_186">
+                    <rect width="16" height="16" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="mail" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M2.66628 2.66602C2.29059 2.66602 1.96245 2.85952 1.77253 3.15143L7.62253 9.00143C7.83798 9.21688 8.16124 9.21688 8.37669 9.00143L14.2267 3.15143C14.0368 2.85952 13.7086 2.66602 13.3329 2.66602H2.66628ZM1.59961 4.48685V12.266C1.59961 12.8569 2.07534 13.3327 2.66628 13.3327H13.3329C13.9239 13.3327 14.3996 12.8569 14.3996 12.266V4.48685L9.13086 9.7556C8.5106 10.3759 7.48862 10.3759 6.86836 9.7556L1.59961 4.48685Z"
+                fill="white" />
+        </svg>
+        <svg id="phone" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7922_196)">
+                <path
+                    d="M14.7511 14.7532L14.4104 13.7513C13.7705 11.8667 12.0378 10.5823 10.0637 10.498C9.88997 10.633 9.70681 10.749 9.51698 10.8505C9.23396 11.5936 8.28308 11.7949 7.72596 11.2258C7.06688 11.1676 6.46346 10.9072 5.93649 10.4981C3.96241 10.5821 2.23015 11.8665 1.58982 13.7513L1.24962 14.7532C1.15128 15.0414 1.19864 15.359 1.37604 15.6063C1.55287 15.8539 1.839 16.0006 2.14332 16.0006H13.857C14.1612 16.0006 14.4474 15.8539 14.6243 15.6063C14.8016 15.359 14.8489 15.0414 14.7511 14.7532Z"
+                    fill="white" stroke="white" stroke-width="0.033497" />
+                <path
+                    d="M9.30337 9.73527C10.4494 8.92977 11.2509 7.15095 11.2509 5.43121C11.2509 0.54377 4.74805 0.548962 4.74805 5.43121C4.74805 7.52133 5.93149 9.69548 7.47959 10.1059C7.62885 9.68299 8.02834 9.37712 8.50175 9.37712C8.82011 9.37709 9.10413 9.51674 9.30337 9.73527Z"
+                    fill="white" stroke="white" stroke-width="0.033497" />
+                <path
+                    d="M3.3213 7.47124C3.48252 8.10453 4.36118 7.93028 4.36118 7.34378C4.36118 4.99303 4.47353 4.77352 4.15882 4.51838C4.87924 0.0790882 11.0851 0.112384 11.8404 4.51888C11.5262 4.77483 11.6386 4.9933 11.6386 7.34378C11.6386 7.52764 11.7374 7.68193 11.8794 7.77763C11.8794 9.60637 11.1376 9.49944 8.90705 10.0907C8.5622 9.71637 7.94626 9.96006 7.94626 10.4649C7.94626 11.0972 8.85245 11.2452 9.02828 10.6096C10.8291 10.132 12.4121 9.98143 12.4121 8.18157V7.8122C12.5458 7.743 12.6404 7.6203 12.6784 7.47124C14.4143 7.43586 14.4148 4.83439 12.6784 4.79901C12.6425 4.65699 12.5541 4.54099 12.4298 4.47024C12.4745 3.93757 12.3648 3.23738 12.0594 2.56141C9.93551 -1.82116 3.6625 -0.106385 3.56425 4.14096C3.55072 4.2848 3.56164 4.38677 3.56994 4.47024C3.4456 4.54099 3.3572 4.65699 3.3213 4.79901C2.59408 4.81305 2.00781 5.40477 2.00781 6.13514C2.00781 6.86548 2.59408 7.45717 3.3213 7.47124Z"
+                    fill="white" stroke="white" stroke-width="0.033497" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7922_196">
+                    <rect width="16" height="16" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="fix-phone" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7923_95)">
+                <path
+                    d="M22 44C34.1503 44 44 34.1503 44 22C44 9.84974 34.1503 0 22 0C9.84974 0 0 9.84974 0 22C0 34.1503 9.84974 44 22 44Z"
+                    fill="#454545" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M14.0087 9.35649C14.1581 9.4076 14.3885 9.52688 14.5208 9.61211C15.3315 10.149 17.5888 13.0334 18.3271 14.4736C18.7495 15.2959 18.8903 15.9051 18.758 16.3568C18.6214 16.8425 18.3953 17.0981 17.384 17.9119C16.9786 18.24 16.5988 18.5766 16.5391 18.6661C16.3855 18.8876 16.2617 19.3222 16.2617 19.629C16.266 20.3405 16.7269 21.6315 17.3328 22.6242C17.8021 23.3954 18.6428 24.3838 19.4749 25.1423C20.452 26.0371 21.314 26.6463 22.2869 27.1278C23.5372 27.7498 24.301 27.9074 24.86 27.6476C25.0008 27.5836 25.1501 27.4984 25.1971 27.4601C25.2397 27.4218 25.5683 27.0212 25.9268 26.5782C26.618 25.7089 26.7759 25.5684 27.2496 25.4065C27.8513 25.202 28.4657 25.2573 29.0844 25.5726C29.5538 25.8155 30.5779 26.4503 31.2393 26.9105C32.1098 27.5197 33.9703 29.0365 34.2221 29.3391C34.6658 29.8844 34.7427 30.5831 34.4439 31.3544C34.1281 32.1681 32.8992 33.6935 32.0415 34.3454C31.2649 34.9333 30.7145 35.1591 29.9891 35.1932C29.3917 35.223 29.1442 35.1719 28.3804 34.8566C22.3893 32.3897 17.6059 28.7085 13.8081 23.651C11.8239 21.0094 10.3134 18.2698 9.28067 15.428C8.67905 13.7706 8.64921 13.0505 9.14413 12.2027C9.35753 11.8448 10.2664 10.9585 10.9278 10.4643C12.0288 9.64621 12.5365 9.3437 12.9419 9.25851C13.2193 9.19884 13.7014 9.2457 14.0087 9.35649Z"
+                    fill="white" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7923_95">
+                    <rect width="44" height="44" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="fix-mess" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7923_99)">
+                <path
+                    d="M22 44C34.1503 44 44 34.1503 44 22C44 9.84974 34.1503 0 22 0C9.84974 0 0 9.84974 0 22C0 34.1503 9.84974 44 22 44Z"
+                    fill="#454545" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M22.0026 7.70312C14.1041 7.70312 7.70117 13.6318 7.70117 20.9452C7.70117 25.1125 9.78083 28.8296 13.0309 31.257V36.306L17.9004 33.6335C19.2 33.9932 20.5767 34.1873 22.0026 34.1873C29.9011 34.1873 36.304 28.2586 36.304 20.9452C36.304 13.6318 29.9011 7.70312 22.0026 7.70312ZM23.4221 25.5324L19.7801 21.6481L12.6738 25.5324L20.4908 17.2341L24.2216 21.1184L31.239 17.2341L23.4221 25.5324Z"
+                    fill="white" />
+            </g>
+            <defs>
+                <clipPath id="clip0_7923_99">
+                    <rect width="44" height="44" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+        <svg id="fix-zalo" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_7923_103)">
+                <path
+                    d="M22 44C34.1503 44 44 34.1503 44 22C44 9.84974 34.1503 0 22 0C9.84974 0 0 9.84974 0 22C0 34.1503 9.84974 44 22 44Z"
+                    fill="#454545" />
+                <mask id="mask0_7923_103" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="8" y="9" width="28"
+                    height="26">
+                    <path d="M35.1532 9.90234H8.78906V34.1023H35.1532V9.90234Z" fill="white" />
+                </mask>
+                <g mask="url(#mask0_7923_103)">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M15.2735 34.0911C15.7768 34.086 16.28 34.0808 16.7825 34.0808C16.8971 34.0808 17.0119 34.0858 17.1265 34.0969H25.4053C26.0929 34.0969 26.7804 34.0981 27.4679 34.0993C28.8429 34.1018 30.218 34.1043 31.593 34.0969H31.6217C33.5352 34.0802 35.0707 32.5726 35.0592 30.7213V27.4788C35.0592 27.4586 35.0607 27.4337 35.0623 27.4075C35.0671 27.3261 35.0726 27.2329 35.0363 27.2349C34.9332 27.2405 34.7706 27.2761 34.7133 27.3315C34.2739 27.6149 33.8478 27.9244 33.4217 28.2339C32.5695 28.8529 31.7174 29.4719 30.7587 29.8821C27.0279 31.0997 23.7282 31.1574 20.226 30.3389C20.0344 30.2714 19.9431 30.279 19.7811 30.2924C19.6768 30.3011 19.5431 30.3122 19.3342 30.3072C19.3088 30.3081 19.2824 30.3089 19.2549 30.3097C18.9094 30.3201 18.4078 30.3352 17.8083 30.6881C16.4046 31.1038 14.5008 31.1574 13.517 31.0151C13.5215 31.0249 13.5242 31.0333 13.5264 31.0411C13.5231 31.0345 13.5199 31.0279 13.5168 31.0212C13.5031 31.0063 13.4859 30.9931 13.4691 30.9804C13.4158 30.9397 13.3679 30.9032 13.4595 30.8272C13.4862 30.8106 13.513 30.7933 13.5397 30.7761C13.5932 30.7416 13.6467 30.7071 13.7001 30.6775C14.4507 30.2064 15.1554 29.6909 15.6194 28.9315C16.2503 28.1915 15.9579 27.9029 15.4004 27.3528L15.3794 27.3321C12.6634 24.6508 11.8642 21.8058 12.1475 17.9789C12.4855 15.8782 13.4824 14.0712 14.9205 12.4971C15.7913 11.5437 16.8283 10.7733 17.9627 10.1303C17.9791 10.1202 17.9982 10.112 18.0177 10.1036C18.0731 10.0797 18.1319 10.0545 18.1403 9.98061C18.147 9.92229 18.0502 9.90302 18.0158 9.90302C17.3693 9.90302 16.7311 9.89743 16.0959 9.89186C14.8341 9.88081 13.584 9.86985 12.3036 9.90303C10.4645 9.95292 8.78841 11.1783 8.81877 13.3618C8.82641 17.2198 8.82387 21.0753 8.82132 24.93C8.82005 26.8571 8.81877 28.7839 8.81877 30.7108C8.81877 32.5011 10.2339 34.0032 12.0845 34.0753C13.146 34.1129 14.2102 34.102 15.2735 34.0911ZM13.5883 31.1407C13.593 31.1471 13.5978 31.1534 13.6027 31.1598C13.7031 31.2459 13.8026 31.3329 13.9016 31.4206C13.8058 31.3316 13.7067 31.2427 13.603 31.1537C13.5977 31.1491 13.5928 31.1448 13.5883 31.1407ZM16.5331 33.8112C16.4974 33.7889 16.4629 33.7653 16.4332 33.7366C16.4306 33.7362 16.4278 33.7356 16.4249 33.7349C16.4276 33.7375 16.4303 33.7401 16.433 33.7427C16.4627 33.7687 16.4973 33.7904 16.5331 33.8112Z"
+                        fill="white" />
+                    <path
+                        d="M17.6772 21.6759C18.5423 21.6759 19.3559 21.6703 20.1637 21.6759C20.6163 21.6814 20.8627 21.8643 20.9085 22.2135C20.9601 22.6514 20.6965 22.9452 20.2038 22.9507C19.2757 22.9618 18.3532 22.9563 17.4251 22.9563C17.1558 22.9563 16.8923 22.9674 16.623 22.9507C16.2907 22.9341 15.9641 22.8676 15.8037 22.535C15.6433 22.2024 15.7579 21.9031 15.9756 21.6315C16.8579 20.5452 17.7459 19.4532 18.634 18.3668C18.6855 18.3003 18.7371 18.2338 18.7887 18.1728C18.7314 18.0786 18.6512 18.1229 18.5824 18.1174C17.9637 18.1119 17.3392 18.1174 16.7204 18.1119C16.5772 18.1119 16.4339 18.0952 16.2964 18.0675C15.9699 17.9955 15.7693 17.6795 15.8438 17.3691C15.8954 17.1585 16.0673 16.9867 16.285 16.9368C16.4225 16.9035 16.5657 16.8869 16.7089 16.8869C17.7288 16.8814 18.7543 16.8814 19.7741 16.8869C19.9575 16.8814 20.1351 16.9035 20.3127 16.9479C20.7023 17.0754 20.8684 17.4246 20.7137 17.7904C20.5762 18.1063 20.3585 18.3779 20.1408 18.6495C19.3903 19.5752 18.6397 20.4953 17.8892 21.4098C17.8262 21.4819 17.7689 21.5539 17.6772 21.6759Z"
+                        fill="white" />
+                    <path
+                        d="M24.3234 18.7617C24.4609 18.5899 24.6041 18.4292 24.839 18.3848C25.2916 18.2961 25.7156 18.5788 25.7213 19.0223C25.7385 20.1308 25.7328 21.2394 25.7213 22.348C25.7213 22.6362 25.5265 22.8912 25.2458 22.9743C24.9593 23.0796 24.6327 22.9965 24.4437 22.7581C24.3463 22.6417 24.3062 22.6196 24.1687 22.7249C23.6473 23.1351 23.0572 23.2071 22.4212 23.0076C21.4014 22.6861 20.9832 21.9156 20.8686 20.9789C20.7483 19.9645 21.0978 19.0999 22.0374 18.5677C22.8165 18.1188 23.6072 18.1576 24.3234 18.7617ZM22.2952 20.7849C22.3066 21.0288 22.3868 21.2616 22.5358 21.4556C22.8452 21.8547 23.4353 21.9378 23.8536 21.6385C23.9223 21.5886 23.9853 21.5276 24.0426 21.4556C24.3635 21.0343 24.3635 20.3415 24.0426 19.9202C23.8822 19.704 23.6301 19.5765 23.3608 19.571C22.7306 19.5322 22.2895 20.0033 22.2952 20.7849ZM28.2938 20.8181C28.2479 19.3936 29.2162 18.3294 30.5912 18.2906C32.0522 18.2463 33.1179 19.1941 33.1637 20.5798C33.2095 21.9821 32.3215 22.9743 30.9522 23.1073C29.4568 23.2515 28.2709 22.2039 28.2938 20.8181ZM29.7318 20.6851C29.7204 20.9623 29.8063 21.2339 29.9782 21.4611C30.2933 21.8602 30.8834 21.9378 31.296 21.6274C31.359 21.5831 31.4105 21.5276 31.4621 21.4722C31.7944 21.0509 31.7944 20.3415 31.4678 19.9202C31.3074 19.7096 31.0553 19.5765 30.786 19.571C30.1673 19.5377 29.7318 19.9923 29.7318 20.6851ZM27.7896 19.7151C27.7896 20.5743 27.7953 21.4334 27.7896 22.2925C27.7953 22.6861 27.4745 23.0131 27.0677 23.0242C26.999 23.0242 26.9245 23.0187 26.8557 23.002C26.5693 22.93 26.3515 22.6362 26.3515 22.287V17.8804C26.3515 17.6199 26.3458 17.3649 26.3515 17.1044C26.3573 16.6776 26.638 16.4005 27.062 16.4005C27.4974 16.3949 27.7896 16.6721 27.7896 17.1155C27.7953 17.9802 27.7896 18.8504 27.7896 19.7151Z"
+                        fill="white" />
+                    <path
+                        d="M22.295 20.7835C22.2893 20.002 22.7305 19.5309 23.355 19.5641C23.6242 19.5752 23.8763 19.7027 24.0367 19.9188C24.3576 20.3346 24.3576 21.0329 24.0367 21.4542C23.7274 21.8533 23.1372 21.9364 22.719 21.6371C22.6503 21.5872 22.5872 21.5262 22.5299 21.4542C22.3867 21.2602 22.3065 21.0274 22.295 20.7835ZM29.7317 20.6837C29.7317 19.9964 30.1671 19.5364 30.7859 19.5697C31.0552 19.5752 31.3073 19.7082 31.4677 19.9188C31.7943 20.3401 31.7943 21.0551 31.462 21.4708C31.1411 21.8643 30.5453 21.9309 30.1385 21.6205C30.0755 21.5761 30.0239 21.5207 29.9781 21.4597C29.8062 21.2325 29.726 20.9609 29.7317 20.6837Z"
+                        fill="#0068FF" />
+                </g>
+            </g>
+            <defs>
+                <clipPath id="clip0_7923_103">
+                    <rect width="44" height="44" fill="white" />
+                </clipPath>
+            </defs>
+        </svg>
+    </div>
+    <!-- svg end  -->
+
+    <script src="./js/jquery-3.6.1.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/owl.carousel.min.js"></script>
+    <script src="./js/lazyload.js"></script>
+    <script src="./js/sweetalert2.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
